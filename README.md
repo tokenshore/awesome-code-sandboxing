@@ -44,6 +44,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [landrun](https://github.com/Zouuup/landrun) - Command-line tool that runs any Linux process in an unprivileged sandbox with Landlock filesystem and network rules.
 - [Landlock documentation](https://docs.kernel.org/userspace-api/landlock.html) - Linux kernel documentation for Landlock, the security module that lets an unprivileged process restrict its own filesystem and network access.
 - [libseccomp](https://github.com/seccomp/libseccomp) - Library that provides a portable, high-level interface to the Linux kernel's seccomp system call filtering.
+- [Minijail](https://github.com/google/minijail) - Sandboxing and containment tool from Google, used in ChromeOS and Android, that runs a program with namespaces, seccomp filters and dropped privileges.
 - [nsjail](https://github.com/google/nsjail) - Process isolation tool from Google that combines Linux namespaces, cgroups, resource limits and seccomp-bpf filters.
 - [rust-landlock](https://github.com/landlock-lsm/rust-landlock) - Rust library from the Landlock maintainers for sandboxing a program with Landlock rules.
 - [Sandboxed API](https://github.com/google/sandboxed-api) - Google project that generates sandboxes for C and C++ libraries, so a library runs in a separate restricted process.
